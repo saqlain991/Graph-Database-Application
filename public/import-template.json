@@ -1,0 +1,44 @@
+{
+  "accounts": [
+    { "id": "acc-u1", "accountNumber": "12345678901", "ifsc": "HDFC0001234" }
+  ],
+  "addresses": [
+    { "id": "addr-u1", "line": "42, MG Road", "city": "Mumbai", "pincode": "400001" }
+  ],
+  "phones": [
+    { "id": "phone-u1", "number": "+91 98765 43210" }
+  ],
+  "employees": [
+    {
+      "id": "emp-u1",
+      "name": "Ravi Kumar",
+      "department": "Procurement",
+      "role": "Approver",
+      "accountId": "acc-u1",
+      "addressId": "addr-u1",
+      "phoneId": "phone-u1"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "ven-u1",
+      "name": "Nova Supplies",
+      "gstin": "27ABCDE1234F1Z5",
+      "registeredDate": "2024-03-15",
+      "accountId": "acc-u1",
+      "addressId": "addr-u1",
+      "phoneId": "phone-u1"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-u1",
+      "number": "INV-2024-0001",
+      "amount": 250000,
+      "date": "2024-06-01",
+      "status": "paid",
+      "vendorId": "ven-u1",
+      "approverId": "emp-u1"
+    }
+  ]
+}

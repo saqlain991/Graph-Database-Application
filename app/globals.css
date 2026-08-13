@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: #0e1116;
+  /* Faint forensic grid + a low pool of light behind the canvas. */
+  background-image:
+    radial-gradient(900px 500px at 70% -10%, rgba(91, 141, 239, 0.08), transparent 60%),
+    linear-gradient(rgba(35, 43, 54, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(35, 43, 54, 0.35) 1px, transparent 1px);
+  background-size: auto, 44px 44px, 44px 44px;
+  color: #e6e9ef;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(224, 163, 78, 0.35);
+}
+
+/* Slim, quiet scrollbars — this is a dense console. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2b333f transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2b333f;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
